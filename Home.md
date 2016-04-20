@@ -6,6 +6,8 @@ MarkDown記法
 
 RoomList
 
+[google](http://google.com)
+
 [[google|http://google.com]]
 
 |てーぶる|てーぶる|てーぶる|
