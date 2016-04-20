@@ -4,7 +4,7 @@ MarkDown記法
 
 [[List]]
 
-RoomList
+[RoomList]
 
 |てーぶる|てーぶる|てーぶる|
 |:-----|:-----|:-----|
